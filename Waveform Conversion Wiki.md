@@ -1,5 +1,3 @@
-## Waveform Conversion Wiki
-
 This wiki provides content related to converting waveform data. The CHoRUS waveform data will be provided in WFDB format. 
 
 ### Standardized waveform signal labels
@@ -8,7 +6,7 @@ The signal labels used in the waveform header files need to use standardized nam
 #### Telemetry signals
 As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting a number of different types of telemetry signals. The complete list of high-frequency and low-frequency ("numeric") signals being requested, along with the standardized signal labels are provided in these tables.
 
-###### Table a) High-frequency telemetry signals
+##### Table a) High-frequency telemetry signals
 | Signal Name                    | Signal Label           | Additional Details                                                                                                                        |
 |--------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | Electrocardiogram lead I       | MDC_ECG_LEAD_I         | Electrical activity from the right arm (-) to the left arm (+), providing a lateral view of the heart                                     |
