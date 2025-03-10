@@ -7,59 +7,55 @@ The signal labels used in the waveform header files need to use standardized nam
 As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting a number of different types of telemetry signals. The complete list of high-frequency and low-frequency ("numeric") signals being requested, along with the standardized signal labels are provided in these tables.
 
 ##### Table a) High-frequency telemetry signals
-| Signal Name                    | Signal Label           | Additional Details                                                                                                                        |
-|--------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| Electrocardiogram lead I       | MDC_ECG_LEAD_I         | Electrical activity from the right arm (-) to the left arm (+), providing a lateral view of the heart                                     |
-| Electrocardiogram lead II      | MDC_ECG_LEAD_II        | Electrical activity from the right arm (-) to the left leg (+), providing an inferior view of the heart                                   |
-| Electrocardiogram lead III     | MDC_ECG_LEAD_III       | Electrical activity from the left arm (-) to the left leg (+), providing an inferior view of the heart                                    |
-| Electrocardiogram lead aVR     | MDC_ECG_LEAD_AVR       | Electrical activity directed towards the right arm                                                                                        |
-| Electrocardiogram lead aVL     | MDC_ECG_LEAD_AVL       | Electrical activity directed towards the left arm                                                                                         |
-| Electrocardiogram lead aVF     | MDC_ECG_LEAD_AVF       | Electrical activity directed towards the left leg                                                                                         |
-| Electrocardiogram lead V1      | MDC_ECG_LEAD_V1        | Placed at the 4th intercostal space, right of the sternum, providing a view of right ventricular activity                                 |
-| Electrocardiogram lead V2      | MDC_ECG_LEAD_V2        | Placed at the 4th intercostal space, left of the sternum, providing a view of right ventricular and septal activity                       |
-| Electrocardiogram lead V3      | MDC_ECG_LEAD_V3        | Placed between V2 and V4, providing a transition between septal and anterior views                                                        |
-| Electrocardiogram lead V4      | MDC_ECG_LEAD_V4        | Placed at the 5th intercostal space, midclavicular line, providing a view of anterior left ventricular activity                           |
-| Electrocardiogram lead V5      | MDC_ECG_LEAD_V5        | Placed at the same horizontal level as V4, at the anterior axillary line, providing a view of lateral left ventricular activity           |
-| Electrocardiogram lead V6      | MDC_ECG_LEAD_V6        | Placed at the same horizontal level as V4, at the midaxillary line, providing a view of lateral left ventricular activity                 |
-| Electrocardiogram lead V7      | MDC_ECG_LEAD_V7        | Placed at the same horizontal level as V6, at the posterior axillary line, used for detecting posterior infarctions                       |
-| Electrocardiogram lead V8      | MDC_ECG_LEAD_V8        | Placed at the same horizontal level as V6, at the midscapular line, providing a more posterior view                                       |
-| Electrocardiogram lead V9      | MDC_ECG_LEAD_V9        | Placed at the same horizontal level as V6, at the paraspinal line, offering a view of posterior left ventricular activity                 |
-| Electrocardiogram lead MCL1    | MDC_ECG_LEAD_MCL1      | A modified lead that approximates V1, used in 3-lead and 5-lead monitoring for detecting ventricular arrhythmias and bundle branch blocks |
-| Electrocardiogram lead MCL6    | MDC_ECG_LEAD_MCL6      | A modified lead that approximates V6, used for lateral wall monitoring in continuous telemetry settings                                   |
-| Photoplethysmogram (PPG)       | MDC_PLETH*             | Blood plethysmography                                                                                                                     |
-| Respiration                    | MDC_RESP*              | Breathing; method not specified                                                                                                           |
-| Transthorasic impedance        | MDC_IMPED_TTHOR        | Transthoracic measurement of electrical impedance                                                                                         |
-| Arterial blood pressure (ABP)  | MDC_PRESS_BLD_ART_ABP  | Pressure of the blood in an artery measured as ambulatory                                                                                 |
-| Central venous pressure (CVP)  | MDC_PRESS_BLD_VEN_CENT | Pressure of the blood in the thoracic venae cavae                                                                                         |
-| Pulmonary artery pressure (PAP) | MDC_PRESS_BLD_ART_PULM | Pressure of the blood in the pulmonary artery                                                                                             |
-| Intracranial pressure (ICP)    | MDC_PRESS_INTRA_CRAN   | Pressure inside skull                                                                                                                     |
-| Airway flow (AWF)              | MDC_FLOW_AWAY*         | Gas flow in airway                                                                                                                        |
-| Airway pressure (AWP)          | MDC_PRESS_AWAY*        | Pressure of gas in airway                                                                                                                 |
-| Airway volume (AWV)            | MDC_VOL_AWAY_TIDAL*    | Volume of gas leaving the patient through the patient connection port during an expiratory phase                                          |
-| Capnogram (CO2)                | MDC_CO2_RESP*          | Breathing; method: carbon dioxide measurement                                                                                                                                          |
-
-*Needs to be double-checked as the standard isn't clear
+| Signal Name                    | Signal Label      | Additional Details                                                                                                                       |
+|--------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Electrocardiogram lead I       | MDC_ECG_LEAD_I    | Electrical activity from the right arm (-) to the left arm (+), providing a lateral view of the heart                                    |
+| Electrocardiogram lead II      | MDC_ECG_LEAD_II   | Electrical activity from the right arm (-) to the left leg (+), providing an inferior view of the heart                                  |
+| Electrocardiogram lead III     | MDC_ECG_LEAD_III  | Electrical activity from the left arm (-) to the left leg (+), providing an inferior view of the heart                                   |
+| Electrocardiogram lead aVR     | MDC_ECG_LEAD_AVR  | Electrical activity directed towards the right arm                                                                                       |
+| Electrocardiogram lead aVL     | MDC_ECG_LEAD_AVL  | Electrical activity directed towards the left arm                                                                                        |
+| Electrocardiogram lead aVF     | MDC_ECG_LEAD_AVF  | Electrical activity directed towards the left leg                                                                                        |
+| Electrocardiogram lead V1      | MDC_ECG_LEAD_V1   | Placed at the 4th intercostal space, right of the sternum, providing a view of right ventricular activity                                |
+| Electrocardiogram lead V2      | MDC_ECG_LEAD_V2   | Placed at the 4th intercostal space, left of the sternum, providing a view of right ventricular and septal activity                      |
+| Electrocardiogram lead V3      | MDC_ECG_LEAD_V3   | Placed between V2 and V4, providing a transition between septal and anterior views                                                       |
+| Electrocardiogram lead V4      | MDC_ECG_LEAD_V4   | Placed at the 5th intercostal space, midclavicular line, providing a view of anterior left ventricular activity                          |
+| Electrocardiogram lead V5      | MDC_ECG_LEAD_V5   | Placed at the same horizontal level as V4, at the anterior axillary line, providing a view of lateral left ventricular activity          |
+| Electrocardiogram lead V6      | MDC_ECG_LEAD_V6   | Placed at the same horizontal level as V4, at the midaxillary line, providing a view of lateral left ventricular activity                |
+| Electrocardiogram lead V7      | MDC_ECG_LEAD_V7   | Placed at the same horizontal level as V6, at the posterior axillary line, used for detecting posterior infarctions                      |
+| Electrocardiogram lead V8      | MDC_ECG_LEAD_V8   | Placed at the same horizontal level as V6, at the midscapular line, providing a more posterior view                                      |
+| Electrocardiogram lead V9      | MDC_ECG_LEAD_V9   | Placed at the same horizontal level as V6, at the paraspinal line, offering a view of posterior left ventricular activity                |
+| Electrocardiogram lead MCL1    | MDC_ECG_LEAD_MCL1 | A modified lead that approximates V1, used in 3-lead and 5-lead monitoring for detecting ventricular arrhythmias and bundle branch blocks |
+| Electrocardiogram lead MCL6    | MDC_ECG_LEAD_MCL6 | A modified lead that approximates V6, used for lateral wall monitoring in continuous telemetry settings                                  |
+| Photoplethysmogram (PPG)       | MDC_PLETH         | Blood plethysmography                                                                                                                    |
+| Respiration                    | MDC_RESP          | Breathing; method not specified                                                                                                          |
+| Transthorasic impedance        | MDC_IMPED_TTHOR   | Transthoracic measurement of electrical impedance                                                                                        |
+| Arterial blood pressure (ABP)  | MDC_PRESS_BLD_ART | Pressure of the blood in an artery                                                                                 |
+| Central venous pressure (CVP)  | MDC_PRESS_BLD_VEN_CENT | Pressure of the blood in the thoracic venae cavae                                                                                        |
+| Pulmonary artery pressure (PAP) | MDC_PRESS_BLD_ART_PULM | Pressure of the blood in the pulmonary artery                                                                                            |
+| Intracranial pressure (ICP)    | MDC_PRESS_INTRA_CRAN | Pressure inside skull                                                                                                                    |
+| Airway flow (AWF)              | MDC_FLOW_AWAY     | Gas flow in airway                                                                                                                       |
+| Airway pressure (AWP)          | MDC_PRESS_AWAY    | Pressure of gas in airway                                                                                                                |
+| Airway volume (AWV)            | MDC_VOL_AWAY_TIDAL | Volume of gas leaving the patient through the patient connection port during an expiratory phase                                         |
+| Capnogram (CO2)                | MDC_CO2_RESP      | Breathing; method: carbon dioxide measurement                                                                                                                                         |
 
 ##### Table b) Low-frequency ("numeric") signals
-| Signal Name                              | Signal Label               | Additional Details                                                                                     |
-|------------------------------------------|----------------------------|--------------------------------------------------------------------------------------------------------|
-| Heart rate (HR)                          | MDC_ECG_HEART_RATE         | Rate of cardiac beats                                                                                  |  
-| QT interval                              | MDC_ECG_TIME_PD_QT_GL*     | Duration of the interval between the QRS onset and T wave offset of ECG (global)                       |  
-| ST elevation / depression                | MDC_ECG_AMPL_ST*           | Amplitude of the ST segment at xx ms after the end of QRS complex of ECG in specified <lead>           | 
-| Respiratory rate (RR)                    | MDC_RESP_RATE              | Rate of breathing; method not specified                                                                |
-| Oxygen saturation (SpO2)                 | MDC_SAT_O2                 | Peripheral oxygen saturation                                                                           |  
-| Perfusion index                          | MDC_BLD_PERF_INDEX*        | Tissue perfusion computed as milliliters per minute of blood flow per gram of tissue                   |  
-| Pulse rate (from PPG or BP)              | MDC_PULS_RATE              | Rate of blood pulse in an artery                                                                       |  
-| Mean arterial blood pressure (ABPm)      | MDC_PRESS_BLD_ART_MEAN*    | Mean pressure of the blood in an artery                                                                |  
-| Systolic arterial blood pressure (ABPs)  | MDC_PRESS_BLD_ART_SYS*     | Systolic pressure of the blood in an artery                                                            | 
-| Diastolic arterial blood pressure (ABPd) | MDC_PRESS_BLD_ART_DIA*     | Diastolic pressure of the blood in an artery                                                           | 
-| Mean noninvasive blood pressure (NBPm)   | MDC_PRESS_BLD_NONINV_MEAN* | Pressure of the blood, obtained noninvasively (i.e., fingertip), as computed by averaging on one cycle |  
-| Systolic noninvasive blood pressure (NBPs) | MDC_PRESS_BLD_NONINV_SYS*  | Pressure of the blood, obtained noninvasively (i.e., fingertip), at the systolic phase                 | 
-| Diastolic noninvasive blood pressure (NBPd) | MDC_PRESS_BLD_NONINV_DIA*  | Pressure of the blood, obtained noninvasively (i.e., fingertip), at the diastolic phase                |
-| End tidal CO2                            | MDC_CONC_AWAY_CO2_ET       | Partial pressure of carbon dioxide in airway gas measured at the end of expiration.                    |
-| Cerebral oxygen saturation (rSO2)        | MDC_SAT_O2_CEREB           | Regional oxygen saturation                                                                             |
-
-*Needs to be double-checked as the standard isn't clear
+| Signal Name                              | Signal Label          | Additional Details                                                                                     |
+|------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|
+| Heart rate (HR)                          | MDC_ECG_HEART_RATE    | Rate of cardiac beats                                                                                  |  
+| QT interval                              | MDC_ECG_TIME_PD_QT_GL | Duration of the interval between the QRS onset and T wave offset of ECG (global)                       |  
+| ST elevation / depression                | MDC_ECG_AMPL_ST       | Amplitude of the ST segment at xx ms after the end of QRS complex of ECG in specified <lead>           | 
+| Respiratory rate (RR)                    | MDC_RESP_RATE         | Rate of breathing; method not specified                                                                |
+| Oxygen saturation (SpO2)                 | MDC_SAT_O2            | Peripheral oxygen saturation                                                                           |  
+| Perfusion index                          | MDC_BLD_PERF_INDEX    | Tissue perfusion computed as milliliters per minute of blood flow per gram of tissue                   |  
+| Pulse rate (from PPG or BP)              | MDC_PULS_RATE         | Rate of blood pulse in an artery                                                                       |  
+| Mean arterial blood pressure (ABPm)      | MDC_PRESS_BLD_ART_MEAN | Mean pressure of the blood in an artery                                                                |  
+| Systolic arterial blood pressure (ABPs)  | MDC_PRESS_BLD_ART_SYS | Systolic pressure of the blood in an artery                                                            | 
+| Diastolic arterial blood pressure (ABPd) | MDC_PRESS_BLD_ART_DIA | Diastolic pressure of the blood in an artery                                                           | 
+| Mean noninvasive blood pressure (NBPm)   | MDC_PRESS_BLD_NONINV_MEAN | Pressure of the blood, obtained noninvasively (i.e., fingertip), as computed by averaging on one cycle |  
+| Systolic noninvasive blood pressure (NBPs) | MDC_PRESS_BLD_NONINV_SYS | Pressure of the blood, obtained noninvasively (i.e., fingertip), at the systolic phase                 | 
+| Diastolic noninvasive blood pressure (NBPd) | MDC_PRESS_BLD_NONINV_DIA | Pressure of the blood, obtained noninvasively (i.e., fingertip), at the diastolic phase                |
+| End tidal CO2                            | MDC_CONC_AWAY_CO2_ET  | Partial pressure of carbon dioxide in airway gas measured at the end of expiration.                    |
+| Cerebral oxygen saturation (rSO2)        | MDC_SAT_O2_CEREB      | Regional oxygen saturation                                                                             |
 
 #### Electroencephalogram signals
 As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting EEG signals. This table provides standardized signal labels for the signals from the 10-20 EEG standard.
