@@ -61,7 +61,7 @@ As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Dat
 | Cerebral oxygen saturation (rSO2)        | MDC_SAT_O2_CEREB      | Regional oxygen saturation                                                                             |
 
 #### Electroencephalogram signals
-As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting EEG signals. This table provides standardized signal labels for the signals from the 10-20 EEG standard. The EEG signals should be sampled at 128Hz or higher and the resolution should be 1uV, at a minimum.  
+As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting EEG signals. This table provides standardized signal labels for the signals from the 10-20 EEG standard. The EEG signals should be sampled at 128Hz or higher and the resolution should be 1uV or smaller.  
 
 | Signal Name                   | Signal Label            | Additional Details                                           |
 |-------------------------------|-------------------------|--------------------------------------------------------------|
