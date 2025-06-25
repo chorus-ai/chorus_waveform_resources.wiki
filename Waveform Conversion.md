@@ -61,28 +61,33 @@ As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Dat
 | Cerebral oxygen saturation (rSO2)        | MDC_SAT_O2_CEREB      | Regional oxygen saturation                                                                             |
 
 #### Electroencephalogram signals
-As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting EEG signals. This table provides standardized signal labels for the signals from the 10-20 EEG standard. The EEG signals should be sampled at 128Hz or higher and the resolution should be 1uV or smaller.  
+As outlined in the SOP on [contributing waveforms](/Chorus_SOP/docs/Waveform-Data/), we are requesting EEG signals. This table provides standardized signal labels for the signals from the 10-20 EEG standard along with a few related EOG signals. These EEG signals should be sampled at 128Hz or higher and the resolution should be 1uV or smaller.  
 
-| Signal Name                   | Signal Label            | Additional Details                                           |
-|-------------------------------|-------------------------|--------------------------------------------------------------|
-| EEG Frontal Pole Left (Fp1)   | MDC_HEAD_FRONT_POLAR_L  | Frontopolar (theta 90, phi 108)                    |
-| EEG Frontal Pole Right (Fp2)  | MDC_HEAD_FRONT_POLAR_R  | Frontopolar (theta 90, phi 72)                    |
-| EEG Frontal Left (F3)         | MDC_HEAD_FRONT_L_3      | Frontal (theta 64, phi 129.1)                            |
-| EEG Frontal Right (F4)        | MDC_HEAD_FRONT_R_4      | Frontal (theta 64, phi 50.9)                           |
-| EEG Central Midline (Fz)      | MDC_HEAD_FRONT_MID      | Frontal (theta 45, phi 90)             |
-| EEG Frontal Left Outer (F7)   | MDC_HEAD_FRONT_L_7      | Frontal (theta 90, phi 144)                      |
-| EEG Frontal Right Outer (F8)  | MDC_HEAD_FRONT_R_8      | Frontal (theta 90, phi 36)                     |
-| EEG Central Left (C3)         | MDC_HEAD_CENT_L_3       | Central (theta 45, phi 180)                          |
-| EEG Central Right (C4)        | MDC_HEAD_CENT_R_4       | Central (theta 45, phi 0)                         |
-| EEG Central Midline (Cz)      | MDC_HEAD_CENT_MID       | Central (theta 0, phi 0)             |
-| EEG Parietal Left (P3)        | MDC_HEAD_PARIET_L_3     | Parietal (theta 64, phi 230.9)                           |
-| EEG Parietal Right (P4)       | MDC_HEAD_PARIET_R_4     | Parietal (theta 64, phi 309.1)                          |
-| EEG Central Midline (Pz)      | MDC_HEAD_PARIET_MID     | Parietal (theta 45, phi 270)             |
-| EEG Occipital Left (O1)       | MDC_HEAD_OCCIP_L        | Occipital (theta 90, phi 252)                          |
-| EEG Occipital Right (O2)      | MDC_HEAD_OCCIP_R        | Occipital (theta 90, phi 288)                        |
-| EEG Temporal Left (T3)        | MDC_HEAD_TEMPOR_L_3     | Temporal (theta 90, phi 180)                           |
-| EEG Temporal Right (T4)       | MDC_HEAD_TEMPOR_R_4     | Temporal (theta 90, phi 0)                          |
-| EEG Temporal Left Outer (T5)  | MDC_HEAD_TEMPOR_L_5     | Temporal (theta 90, phi 216)                 |
-| EEG Temporal Right Outer (T6) | MDC_HEAD_TEMPOR_R_6     | Temporal (theta 90, phi 324)                |
-| EEG Mastoid Left (A1)         | MDC_HEAD_AURIC_L        | Left ear (theta 120, phi 180)  |
-| EEG Mastoid Right (A2)        | MDC_HEAD_AURIC_R        | Right ear (theta 120, phi 0) |
+| Signal Name                   | Signal Label                | Additional Details                                                                                                      |
+|-------------------------------|-----------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| EEG Frontal Pole Left (Fp1)   | MDC_HEAD_FRONT_POLAR_L      | Frontopolar (theta 90, phi 108)                                                                                         |
+| EEG Frontal Pole Right (Fp2)  | MDC_HEAD_FRONT_POLAR_R      | Frontopolar (theta 90, phi 72)                                                                                          |
+| EEG Frontal Left (F3)         | MDC_HEAD_FRONT_L_3          | Frontal (theta 64, phi 129.1)                                                                                           |
+| EEG Frontal Right (F4)        | MDC_HEAD_FRONT_R_4          | Frontal (theta 64, phi 50.9)                                                                                            |
+| EEG Central Midline (Fz)      | MDC_HEAD_FRONT_MID          | Frontal (theta 45, phi 90)                                                                                              |
+| EEG Frontal Left Outer (F7)   | MDC_HEAD_FRONT_L_7          | Frontal (theta 90, phi 144)                                                                                             |
+| EEG Frontal Right Outer (F8)  | MDC_HEAD_FRONT_R_8          | Frontal (theta 90, phi 36)                                                                                              |
+| EEG Central Left (C3)         | MDC_HEAD_CENT_L_3           | Central (theta 45, phi 180)                                                                                             |
+| EEG Central Right (C4)        | MDC_HEAD_CENT_R_4           | Central (theta 45, phi 0)                                                                                               |
+| EEG Central Midline (Cz)      | MDC_HEAD_CENT_MID           | Central (theta 0, phi 0)                                                                                                |
+| EEG Parietal Left (P3)        | MDC_HEAD_PARIET_L_3         | Parietal (theta 64, phi 230.9)                                                                                          |
+| EEG Parietal Right (P4)       | MDC_HEAD_PARIET_R_4         | Parietal (theta 64, phi 309.1)                                                                                          |
+| EEG Central Midline (Pz)      | MDC_HEAD_PARIET_MID         | Parietal (theta 45, phi 270)                                                                                            |
+| EEG Occipital Left (O1)       | MDC_HEAD_OCCIP_L            | Occipital (theta 90, phi 252)                                                                                           |
+| EEG Occipital Right (O2)      | MDC_HEAD_OCCIP_R            | Occipital (theta 90, phi 288)                                                                                           |
+| EEG Temporal Left (T3)        | MDC_HEAD_TEMPOR_L_3         | Temporal (theta 90, phi 180)                                                                                            |
+| EEG Temporal Right (T4)       | MDC_HEAD_TEMPOR_R_4         | Temporal (theta 90, phi 0)                                                                                              |
+| EEG Temporal Left Outer (T5)  | MDC_HEAD_TEMPOR_L_5         | Temporal (theta 90, phi 216)                                                                                            |
+| EEG Temporal Right Outer (T6) | MDC_HEAD_TEMPOR_R_6         | Temporal (theta 90, phi 324)                                                                                            |
+| EEG Mastoid Left (A1)         | MDC_HEAD_AURIC_L            | Left ear (theta 120, phi 180)                                                                                           |
+| EEG Mastoid Right (A2)        | MDC_HEAD_AURIC_R            | Right ear (theta 120, phi 0)                                                                                            |
+| EOG Left Eye Channel 5 (El5)  | MDC_EYE_CANTH_OUTER_ABOVE_L | Electrode slightly above the outer canthus of the left eye in the position suggested by the sleep stage scoring manual  |
+| EOG Right Eye Channel 5 (Er5) | MDC_EYE_CANTH_OUTER_ABOVE_R | Electrode slightly above the outer canthus of the right eye in the position suggested by the sleep stage scoring manual |
+| EOG Left Eye Channel 6 (El6)  | MDC_EYE_CANTH_OUTER_BELOW_L | Electrode slightly below the outer canthus of the left eye in the position suggested by the sleep stage scoring manual  |
+| EOG Right Eye Channel 6 (Er6) | MDC_EYE_CANTH_OUTER_BELOW_R | Electrode slightly below the outer canthus of the right eye in the position suggested by the sleep stage scoring manual |
+| ECG Lead                      | MDC_ECG_LEAD                | Generic ECG/EKG lead (collected as part of an EEG)                                                                      |
